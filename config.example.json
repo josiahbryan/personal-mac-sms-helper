@@ -1,0 +1,15 @@
+{
+  "vip_contacts": [
+    "Dad",
+    "Mom",
+    "Wife",
+    "Boss",
+    "Emergency Contact"
+  ],
+  "alert_sound": "/System/Library/Sounds/Glass.aiff",
+  "alert_volume": 100,
+  "alert_repeat": 3,
+  "cooldown_seconds": 5,
+  "log_notifications": false
+}
+

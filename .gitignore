@@ -1,0 +1,32 @@
+# User-specific configuration
+config.json
+
+# Logs
+*.log
+native_host.log
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Chrome extension development
+chrome-extension.pem
+chrome-extension.crx
+
+# Temporary files
+*.tmp
+*.temp
+
+# User data
+user_data/
+
